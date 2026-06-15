@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.env
+
+# Model checkpoints (keep best.pt, ignore last.pt)
+last.pt
+runs/
+
+# Dataset (too large for GitHub)
+*.zip
+*.tar.gz
+bisindo.v3*/
+
+# Screenshots (generated at runtime)
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
